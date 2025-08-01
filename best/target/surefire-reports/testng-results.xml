@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-01T20:40:26 IST" name="SampleSuite" finished-at="2025-08-01T20:41:20 IST" duration-ms="54139">
+    <groups>
+    </groups>
+    <test started-at="2025-08-01T20:40:26 IST" name="SampleTest" finished-at="2025-08-01T20:41:20 IST" duration-ms="54139">
+      <class name="vaibhav.standered.FinalClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:26 IST" name="setUp" finished-at="2025-08-01T20:40:31 IST" duration-ms="5100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:31 IST" name="loginTest" finished-at="2025-08-01T20:40:34 IST" duration-ms="2642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="addItemsToCart()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:34 IST" name="addItemsToCart" finished-at="2025-08-01T20:40:39 IST" depends-on-methods="vaibhav.standered.FinalClass.loginTest" duration-ms="5091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addItemsToCart -->
+        <test-method signature="viewCartAndCheckout()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:39 IST" name="viewCartAndCheckout" finished-at="2025-08-01T20:40:50 IST" depends-on-methods="vaibhav.standered.FinalClass.addItemsToCart" duration-ms="11299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewCartAndCheckout -->
+        <test-method signature="enterDeliveryDetailsAndPlaceOrder()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:50 IST" name="enterDeliveryDetailsAndPlaceOrder" finished-at="2025-08-01T20:40:51 IST" depends-on-methods="vaibhav.standered.FinalClass.viewCartAndCheckout" duration-ms="1385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterDeliveryDetailsAndPlaceOrder -->
+        <test-method signature="verifyOrderConfirmation()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:51 IST" name="verifyOrderConfirmation" finished-at="2025-08-01T20:40:52 IST" depends-on-methods="vaibhav.standered.FinalClass.enterDeliveryDetailsAndPlaceOrder" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOrderConfirmation -->
+        <test-method signature="verifyWithOrderHistory()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:40:52 IST" name="verifyWithOrderHistory" finished-at="2025-08-01T20:41:19 IST" depends-on-methods="vaibhav.standered.FinalClass.verifyOrderConfirmation" duration-ms="26999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWithOrderHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:vaibhav.standered.FinalClass@5e316c74]" started-at="2025-08-01T20:41:19 IST" name="tearDown" finished-at="2025-08-01T20:41:20 IST" duration-ms="891" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- vaibhav.standered.FinalClass -->
+    </test> <!-- SampleTest -->
+  </suite> <!-- SampleSuite -->
+</testng-results>

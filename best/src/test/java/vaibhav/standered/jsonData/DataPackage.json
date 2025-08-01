@@ -1,0 +1,16 @@
+[
+  {
+    "email": "pikasho@gmail.com",
+    "password": "Vaibhav123",
+    "url": "https://rahulshettyacademy.com/client",
+    "items": ["ZARA COAT 3", "IPHONE 13 PRO"],
+    "country": "India"
+  },
+  {
+    "email": "chacha6666@gmail.com",
+    "password": "Vaibhav@11",
+    "url": "https://rahulshettyacademy.com/client",
+    "items": ["IPHONE 13 PRO"],
+    "country": "Cyprus"
+  }
+]

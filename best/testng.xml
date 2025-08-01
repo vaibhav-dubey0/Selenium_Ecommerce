@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SampleSuite">
+    
+
+    <test name="SampleTest" parallel="false">
+        <classes>
+            <class name="vaibhav.standered.FinalClass"/>
+        </classes>
+        
+    </test>
+</suite>

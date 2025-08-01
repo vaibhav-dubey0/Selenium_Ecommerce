@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SampleSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="SampleTest(failed)" verbose="0">
+    <classes>
+      <class name="vaibhav.standered.FinalClass">
+        <methods>
+          <include name="viewCartAndCheckout"/>
+          <include name="enterDeliveryDetailsAndPlaceOrder"/>
+          <include name="verifyWithOrderHistory"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="loginTest"/>
+          <include name="addItemsToCart"/>
+          <include name="verifyOrderConfirmation"/>
+        </methods>
+      </class> <!-- vaibhav.standered.FinalClass -->
+    </classes>
+  </test> <!-- SampleTest(failed) -->
+</suite> <!-- Failed suite [SampleSuite] -->

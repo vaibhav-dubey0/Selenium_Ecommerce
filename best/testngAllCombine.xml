@@ -1,0 +1,33 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AllCombinedSuit">
+
+     <listeners>
+        <listener class-name="vaibhav.standered.TestNGListinerClass.Listeners"/>
+    </listeners>
+
+    <test name="RunWithTestNGFormate">
+        <classes>
+            <class name="vaibhav.standered.FinalClass"/>
+        </classes>
+    </test>
+    <test name="RunWithMultipleUserTest">
+        <classes>
+            <class name="vaibhav.standered.MultipleUserViaJsonData"/>
+        </classes>
+    </test>
+    <test name="RunWithMultipleUserViaDataProvider">
+        <classes>
+            <class name="vaibhav.standered.RunWithMultipleUserViaDataProvider"/>
+        </classes>
+    </test>
+    <test name="RunMultipleUserViaHashSetData">
+        <classes>
+            <class name="vaibhav.standered.RunMultipleUserViaHashSetData"/>
+        </classes>
+    </test>
+    <test name="NegativeLoginTest">
+        <classes>
+            <class name="vaibhav.standered.NegativeLoginTest"/>
+        </classes>  
+    </test>
+</suite>

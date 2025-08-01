@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="MultiUserSuite">
+
+     <listeners>
+        <listener class-name="vaibhav.standered.TestNGListinerClass.Listeners"/>
+    </listeners>
+    
+    <test name="RunWithMultipleUserTest">
+        <classes>
+            <class name="vaibhav.standered.MultipleUserViaJsonData"/>
+        </classes>
+    </test>
+</suite>
